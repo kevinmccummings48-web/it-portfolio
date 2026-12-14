@@ -7,7 +7,7 @@ Entry-level IT support specialist with a CompTIA A+ certification. This repo doc
 | Lab | Skills | Link |
 |---|---|---|
 | Active Directory Lab | Windows Server 2022, AD DS, DNS, OUs and groups, Windows 10 domain join | [View](active-directory-lab/) |
-
+| Cisco SOHO Network Lab | VLANs, trunking, DHCP, NAT, SSH, ACLs | [View](cisco-soho-lab/) |
 More labs will be added here as I document them.
 
 ## Certifications
