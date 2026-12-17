@@ -7,7 +7,7 @@ A home lab practicing common help desk and junior sysadmin tasks on an Ubuntu vi
 | Item | Detail |
 |---|---|
 | Hypervisor | VirtualBox |
-| Guest OS | Ubuntu Server |
+| Guest OS | Ubuntu Server 26.04.1 LTS |
 | Hostname | ubuntu-lab |
 | Admin account | labadmin |
 | Network | Port forwarding, `ssh -p 2222 labadmin@127.0.0.1` |
