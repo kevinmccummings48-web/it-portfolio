@@ -18,24 +18,24 @@ Ticket creation, categories, priorities, assignment, internal notes, user commun
 ## Walkthrough
 
 ### 1. Help desk dashboard
-![Dashboard](screenshots/01-dashboard.png)
+![Dashboard](01-dashboard.png)
 
 ### 2. Ticket categories
-![Categories](screenshots/02-categories.png)
+![Categories](02-categories.png)
 
 ### 3. Ticket queue
-![Ticket queue](screenshots/03-ticket-queue.png)
+![Ticket queue](03-ticket-queue%20.png)
 
 ### 4. Assigned tickets
-![Assigned tickets](screenshots/04-assigned.png)
+![Assigned tickets](04-assigned.png)
 
 ## Worked example: printer showing offline
 
 ### 5. Internal troubleshooting note
-![Internal note](screenshots/05-notes.png)
+![Internal note](05-notes.png)
 
 ### 6. Reply to the user
-![Reply](screenshots/06-reply.png)
+![Reply](06-reply.png)
 
 ### 7. Resolved ticket
-![Resolved](screenshots/07-resolved.png)
+![Resolved](07-resolved.png)
